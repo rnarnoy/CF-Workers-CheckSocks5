@@ -21,7 +21,7 @@
 
 ## 在线体验
 
-Demo: <https://check.socks5.cmliussss.net>
+Demo: <https://jp.996060.xyz>
 
 ## 部署方式
 
